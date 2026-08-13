@@ -10,7 +10,8 @@ driver = webdriver.Firefox()
 urls = [
     "https://wikipedia.org",
     "https://python.org",
-    "https://github.com"
+    "https://github.com",
+    "https'://stackoverflow.com"
 ]
 
 driver.get(urls[0])
