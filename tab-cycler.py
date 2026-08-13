@@ -1,6 +1,8 @@
 import time
 from selenium import webdriver
 
+# Modificar o navegador abaixo 
+# para o navegador de sua preferência
 driver = webdriver.Firefox()
 
 # Modificar os links abaixo para os sites 
